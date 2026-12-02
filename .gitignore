@@ -1,0 +1,19 @@
+# Personal source photos and generated previews must never be committed.
+# Keep them outside this folder; these rules are a safety net if one slips in.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.bmp
+*.tif
+*.tiff
+previews/
+portrait-data.original.js
+
+# Python / editor clutter
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
